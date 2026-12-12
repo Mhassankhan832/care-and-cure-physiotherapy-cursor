@@ -386,3 +386,4 @@ html,body{overflow-x:clip}
 nav.main a{padding:8px 9px;font-size:.9rem}
 .header-cta .btn{padding:12px 20px}
 @media (max-width:1500px){.header-cta .btn-ghost{display:none}}
+@media (max-width:680px){.menu-btn{font-size:0;padding:11px 13px;gap:0}}
